@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> A2Z Travels|Your Travel destination</title>
+    <link rel="icon" type="image/x-icon" href="./images/iconn.jpg">
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        .main {
+            width: 100%;
+            height: 500px;
+            background-image: url(./images/mmmt.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            padding: 15px;
+        }
+
+        nav {
+            display: flex;
+        }
+
+        .heading {
+            width: 50%;
+            color: black;
+            font-family: Arial, Helvetica, sans-serif;
+            letter-spacing: 6px;
+        }
+
+        .link {
+            text-decoration: none;
+            color: black;
+            font-family: Arial, Helvetica, sans-serif;
+            padding-right: 10px;
+        }
+
+        .navigation {
+            width: 50%;
+        }
+
+        .btn1 {
+            background-color: black;
+            color: white;
+            width: 100px;
+            height: 30px;
+            border: none;
+            border-radius: 20px;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .content>h1 {
+            font-size: 50px;
+            padding: 20px;
+            color: white;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+
+        }
+
+        .content>h3 {
+            font-size: 25px;
+            padding: 10px 20px;
+            color: black;
+            letter-spacing: 2px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .content>p {
+            color: white;
+            font-size: 15px;
+            padding: 10px 20px;
+            width: 500px;
+            letter-spacing: 5px;
+        }
+
+        .btn2 {
+            background-color: black;
+            color: white;
+            width: 100px;
+            height: 30px;
+            border: none;
+            border-radius: 20px;
+            margin-left: 20px;
+            margin-top: 10px;
+
+        }
+
+        .main2 {
+            width: 100%;
+            height: 2000px;
+            padding: 15px;
+        }
+
+        .main2>h3 {
+            text-align: center;
+            padding: 10px;
+            color: black;
+            font-size: 45px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .main2>h5 {
+            text-align: center;
+            padding: 10px;
+            color: grey;
+            font-size: 25px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+        }
+
+        .cards>.card {
+            width: 400px;
+            height: 600px;
+            padding: 10px;
+        }
+
+        .cards>.card:hover {
+            transform: scale(1.1);
+        }
+
+        .cards>.card>img {
+            width: 300px;
+            height: 300px;
+            border-radius: 20px;
+            padding: 10px;
+
+        }
+
+        .cards>.card>.name {
+            color: black;
+            width: 300px;
+            font-weight: 700;
+            font-size: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+
+        }
+
+        .cards>.card>.about {
+            width: 300px;
+            height: 150px;
+            color: black;
+            opacity: 0.8;
+            text-align: center;
+            padding: 5px;
+        }
+
+        .cards>.card>.btns {
+            margin-left: 100px;
+            width: 100px;
+            height: 50px;
+            text-align: center;
+            background-color: black;
+            color: white;
+            border-radius: 10px;
+
+        }
+
+        .main3 {
+            width: 100%;
+            height: 300px;
+            background-color: black;
+            color: white;
+        }
+
+        .main3>h3 {
+            font-size: 20px;
+            letter-spacing: 5px;
+            padding: 10px;
+        }
+
+        .crd1 {
+            width: 70%;
+            display: flex;
+        }
+
+
+        .crd2 {
+            width: 30%;
+        }
+
+        .crd {
+            display: flex;
+        }
+
+        .activity {
+            padding: 10px;
+            width: 40%;
+        }
+
+        .activity1 {
+            padding: 10px;
+            width: 40%;
+        }
+
+        .activity>p {
+            padding: 5px;
+        }
+
+        .activity1>p {
+            padding: 5px;
+        }
+
+        .crd2>h3 {
+            font-size: 20px;
+            letter-spacing: 5px;
+            padding: 10px;
+        }
+
+        .crd2>p {
+            font-size: 15px;
+            padding: 5px;
+        }
+
+        ::placeholder {
+            color: grey;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 10px;
+            text-align: center;
+        }
+
+        form {
+            padding-top: 10px;
+        }
+
+        label {
+            padding: 5px;
+            font-size: 17px;
+
+        }
+
+        input {
+            width: 150px;
+            height: 30px;
+            outline: none;
+            border-radius: 10px;
+        }
+
+        .bnt {
+            width: 100px;
+            height: 30px;
+            background-color: white;
+            color: black;
+            text-align: center;
+            padding: 5px;
+            outline: none;
+            border-radius: 12px;
+        }
+
+        @media screen and (max-width:768px) {
+            nav {
+                width: 100%;
+                height: auto;
+                flex-direction: column;
+            }
+
+            .content>p {
+                width: auto;
+
+            }
+
+            .main2 {
+                height: auto;
+            }
+
+            .main2>h3 {
+                width: auto;
+
+            }
+
+            .main2>h5 {
+                width: auto;
+
+            }
+
+            .cards {
+                flex-direction: column;
+            }
+
+            .card:hover {
+                transform: scale(1.1);
+            }
+
+            .main3 {
+                height: auto;
+            }
+
+            .crd {
+                flex-direction: column;
+            }
+
+            .crd1 {
+                flex-direction: column;
+            }
+
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <nav>
+            <div class="heading">
+                <h2>A2Z Travel</h2>
+            </div>
+            <div class="navigations">
+                <a href="" class="link">Home</a>
+                <a href="" class="link">About</a>
+                <a href="" class="link">Tour Packages</a>
+                <a href="" class="link">Contact</a>
+                <button class="btn1">Explore Places</button>
+            </div>
+        </nav>
+        <div class="content">
+            <h1>Book an exclusive</h1>
+            <h3>home for your personal travel</h3>
+            <p>Each property is hand-picked, personally visited and cannot be found elsewhere</p>
+            <button class="btn2">Explore homes</button>
+        </div>
+    </div>
+    <div class="main2">
+        <h3>Most famous places</h3>
+        <h5>Recommended</h5>
+        <div class="cards">
+            <div class="card">
+                <img src="./images/london.webp">
+                <p class="name">London</p>
+                <p class="about">London offers a vibrant mix of historic landmarks, world-class museums, and diverse
+                    neighborhoods, making it a premier global destination for culture, shopping, and entertainment,
+                    easily navigable by its extensive public transport like the Tube and iconic red buses</p>
+                <button class="btns">Discover Place</button>
+                </p>
+            </div>
+            <div class="card">
+                <img src="./images/rome.jfif">
+                <p class="name">Rome</p>
+                <p class="about">Rome offers travelers a journey through millennia, blending ancient ruins like the
+                    Colosseum with Renaissance art, iconic landmarks, and vibrant piazzas, best explored by walking its
+                    historic center and using public transport like buses and the metro</p>
+                <button class="btns">Discover Place</button>
+            </div>
+            <div class="card">
+                <img src="./images/japan.jpg">
+                <p class="name">Japan</p>
+                <p class="about">Japan offers travelers an incredible blend of ancient tradition and futuristic
+                    innovation, known for its efficient public transport, unique culture, stunning landscapes, and
+                    delicious cuisine, making it an unforgettable destination with something for
+                    everyone</p>
+                <button class="btns">Discover Place</button>
+            </div>
+        </div>
+        <div class="cards">
+            <div class="card">
+                <img src="./images/paris.webp">
+                <p class="name">Paris</p>
+                <p class="about">Paris offers travelers iconic landmarks like the Eiffel Tower, world-class art, and
+                    romantic ambiance, making it a dream destination for culture, history, and culinary delights, while
+                    its efficient Metro system simplifies exploring its charming arrondissements</p>
+                <button class="btns">Discover Place</button>
+            </div>
+            <div class="card">
+                <img src="./images/korea.jpg">
+                <p class="name">South Korea</p>
+                <p class="about">South Korea offers a vibrant travel experience blending futuristic cities with ancient
+                    traditions, featuring easy navigation via excellent public transport, world-class cuisine, rich
+                    history, and stunning natural landscapes, all enhanced by the global "Korean Wave" of pop culture
+                </p>
+                <button class="btns">Discover Place</button>
+            </div>
+            <div class="card">
+                <img src="./images/amsterdam.webp">
+                <p class="name">Amsterdam</p>
+                <p class="about">Amsterdam charms travelers with its iconic canals, historic gabled houses, and
+                    world-class museums like the Rijksmuseum and Van Gogh Museum, offering a unique mix of art, culture,
+                    and cycling-friendly streets. Visitors enjoy scenic canal cruises and exploring vibrant
+                    neighborhoods
+                </p>
+                <button class="btns">Discover Place</button>
+            </div>
+        </div>
+        <div class="cards">
+            <div class="card">
+                <img src="./images/dubai.avif">
+                <p class="name">Dubai</p>
+                <p class="about">Dubai offers a dazzling blend of futuristic skyscrapers, luxurious shopping, and
+                    vibrant desert experiences, making it a top global travel hub for modern adventure and traditional
+                    Arabian culture, easily accessible through its major international airport</p>
+                <button class="btns">Discover Place</button>
+                </p>
+            </div>
+            <div class="card">
+                <img src="./images/china.jpg">
+                <p class="name">China</p>
+                <p class="about">Explore millennia of history through iconic sites such as the Great Wall and Forbidden
+                    City, contrasting with hyper-modern metropolises like Shanghai, while enjoying diverse cuisine and
+                    natural wonders like karst mountains </p>
+                <button class="btns">Discover Place</button>
+            </div>
+            <div class="card">
+                <img src="./images/vietnam.jpg">
+                <p class="name">Vietnam</p>
+                <p class="about">From Northern mountains (Sapa, Ha Long Bay) to Central beaches (Da Nang) and Southern
+                    cities (Ho Chi Minh), Vietnam provides breathtaking scenery, ancient history, UNESCO sites, and
+                    vibrant local life, complemented by famously delicious, cheap street food</p>
+                <button class="btns">Discover Place</button>
+            </div>
+        </div>
+    </div>
+    <div class="main3">
+        <h3>Browse Tours By Activity</h3>
+        <div class="crd">
+            <div class="crd1">
+                <div class="activity">
+                    <p>Hiking</p>
+                    <p>Street shopping</p>
+                    <p>Cooking experiences</p>
+                    <p>SCUBA diving</p>
+                </div>
+                <div class="activity1">
+                    <p>Sea adventures</p>
+                    <p>Wild life </p>
+                    <p>Camping</p>
+                    <p>Monuments siting</p>
+                </div>
+            </div>
+            <div class="crd2">
+                <h3>Newsletter</h3>
+                <p>Subscribe to receive trendy travel itenaries! </p>
+                <form>
+                    <label>Enter Email</label>
+                    <input type="email" placeholder="ENTER YOUR EMAIL">
+                    <button class="bnt">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>
